@@ -10,7 +10,7 @@ Full stack developer with 14 years of experience building custom software.
 - Graphic design and branding (secondary)
 
 ## Tech stack
-Python, Django, REST APIs, JavaScript, HTML, CSS, SQL
+Python, Django, REST APIs
 
 ## Work with me
 Open to freelance projects and long-term work. Based in Egypt.
