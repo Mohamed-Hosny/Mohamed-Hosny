@@ -9,8 +9,7 @@ Full stack developer with 14 years of experience building custom software.
 - Admin dashboards and landing pages
 
 ## Selected work
-- **Multi-tenant SaaS platform** - each merchant gets their own public website plus an admin dashboard, with data isolated per merchant. Django, PostgreSQL, Docker, Nginx and Gunicorn.
-- **Building expenses management app** - tracks shared building costs, who paid and who still owes, per apartment.
+- **Multi-tenant SaaS platform** - each merchant gets their own public website. Django, PostgreSQL, Docker, Nginx and Gunicorn.
 
 ## Tech stack
 Python, Django, PostgreSQL, JavaScript, REST APIs, Docker
